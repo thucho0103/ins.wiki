@@ -4,3 +4,5 @@ Welcome to the ins wiki!
 - [ ] Update the website
 - [ ] Contact the media
 
+
+`http://www.example.com`
