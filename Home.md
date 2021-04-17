@@ -6,3 +6,7 @@ Welcome to the ins wiki!
 
 
 `http://www.example.com`
+
+Gone camping! :tent: Be back soon.
+
+That is so funny! :joy:
